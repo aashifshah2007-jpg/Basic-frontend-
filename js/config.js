@@ -17,7 +17,7 @@ export const config = Object.freeze({
     { id: 'bank', label: 'Bank transfer', instructions: 'Scan the store QR, pay, then upload your screenshot or pdf.' },
   ],
   features: { search: true, sort: true },
-  orders: { endpoint: 'https://basic-backend-nmoh.onrender.com', mock: false },
+  orders: { endpoint: 'https://basic-backend-moaq.onrender.com', mock: false },
   // Public values used by /admin.html for login. The anon key is designed to be
   // public. NEVER put the service_role key here.
   admin: {
